@@ -24,5 +24,8 @@
   <data name="This site name is already taken." xml:space="preserve">
     <value>このサイト名はすでに使われています。</value>
   </data>
+  <data name="You have reached the maximum number of sites ({0})." xml:space="preserve">
+    <value>サイト数の上限（{0}）に達しました。</value>
+  </data>
 
 </root>

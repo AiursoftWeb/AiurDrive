@@ -24,5 +24,8 @@
   <data name="This site name is already taken." xml:space="preserve">
     <value>此網站名稱已被使用。</value>
   </data>
+  <data name="You have reached the maximum number of sites ({0})." xml:space="preserve">
+    <value>你已達到最大網站數量（{0}）。</value>
+  </data>
 
 </root>

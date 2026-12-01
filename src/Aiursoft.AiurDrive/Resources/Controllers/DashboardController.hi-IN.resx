@@ -24,5 +24,8 @@
   <data name="This site name is already taken." xml:space="preserve">
     <value>यह साइट का नाम पहले से ही लिया जा चुका है।</value>
   </data>
+  <data name="You have reached the maximum number of sites ({0})." xml:space="preserve">
+    <value>आपने साइट्स ({0}) की अधिकतम संख्या प्राप्त कर ली है।</value>
+  </data>
 
 </root>

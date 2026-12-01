@@ -24,5 +24,8 @@
   <data name="This site name is already taken." xml:space="preserve">
     <value>Ovo ime mjesta je već zauzeto.</value>
   </data>
+  <data name="You have reached the maximum number of sites ({0})." xml:space="preserve">
+    <value>Postigli ste maksimalan broj lokacija ({0}).</value>
+  </data>
 
 </root>

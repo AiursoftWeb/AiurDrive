@@ -24,5 +24,8 @@
   <data name="This site name is already taken." xml:space="preserve">
     <value>Deze site naam is al in gebruik.</value>
   </data>
+  <data name="You have reached the maximum number of sites ({0})." xml:space="preserve">
+    <value>U heeft het maximale aantal sites ({0}) bereikt.</value>
+  </data>
 
 </root>

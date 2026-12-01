@@ -24,5 +24,8 @@
   <data name="This site name is already taken." xml:space="preserve">
     <value>Αυτό το όνομα ιστότοπου είναι ήδη κατειλημμένο.</value>
   </data>
+  <data name="You have reached the maximum number of sites ({0})." xml:space="preserve">
+    <value>Έχετε φτάσει στον μέγιστο αριθμό τοποθεσιών ({0}).</value>
+  </data>
 
 </root>
