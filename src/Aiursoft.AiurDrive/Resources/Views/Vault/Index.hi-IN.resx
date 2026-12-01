@@ -165,6 +165,9 @@
   <data name="Start Upload" xml:space="preserve">
     <value>अपलोड शुरू करें</value>
   </data>
+  <data name="Storage limit: {0} GiB" xml:space="preserve">
+    <value>स्टोरेज सीमा: {0} GiB</value>
+  </data>
   <data name="Synchronizing..." xml:space="preserve">
     <value>सिंक्रोनाइज़ कर रहा है...</value>
   </data>

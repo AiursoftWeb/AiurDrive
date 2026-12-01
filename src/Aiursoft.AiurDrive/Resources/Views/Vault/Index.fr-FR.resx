@@ -165,6 +165,9 @@
   <data name="Start Upload" xml:space="preserve">
     <value>Démarrer le téléchargement</value>
   </data>
+  <data name="Storage limit: {0} GiB" xml:space="preserve">
+    <value>Limite de stockage : {0} Gio</value>
+  </data>
   <data name="Synchronizing..." xml:space="preserve">
     <value>Synchronisation...</value>
   </data>

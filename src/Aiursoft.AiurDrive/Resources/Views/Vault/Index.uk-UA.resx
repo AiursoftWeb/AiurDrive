@@ -165,6 +165,9 @@
   <data name="Start Upload" xml:space="preserve">
     <value>Почати завантаження</value>
   </data>
+  <data name="Storage limit: {0} GiB" xml:space="preserve">
+    <value>Обмеження сховища: {0} GiB</value>
+  </data>
   <data name="Synchronizing..." xml:space="preserve">
     <value>Синхронізація...</value>
   </data>
