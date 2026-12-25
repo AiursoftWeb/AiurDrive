@@ -91,10 +91,10 @@
     <value>จัดการทุกเว็บไซต์</value>
   </data>
   <data name="Manage Global Settings" xml:space="preserve">
-    <value>จัดการการตั้งค่าทั่วโลก</value>
+    <value>จัดการการตั้งค่าส่วนกลาง</value>
   </data>
   <data name="Override Site Storage Size" xml:space="preserve">
-    <value>ข้ามขนาดพื้นที่จัดเก็บไซต์</value>
+    <value>กำหนดทับขนาดพื้นที่จัดเก็บไซต์</value>
   </data>
   <data name="Read Permissions" xml:space="preserve">
     <value>อ่านสิทธิ์</value>

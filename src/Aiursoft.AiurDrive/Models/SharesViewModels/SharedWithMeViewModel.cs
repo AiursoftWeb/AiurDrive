@@ -7,7 +7,7 @@ public class SharedWithMeViewModel : UiStackLayoutViewModel
 {
     public SharedWithMeViewModel()
     {
-        PageTitle = "Shared with Me";
+        PageTitle = "Shared with me";
     }
     public List<SiteShare> Shares { get; set; } = new();
     public Dictionary<string, string> RoleNames { get; set; } = new();

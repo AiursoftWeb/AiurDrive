@@ -73,7 +73,7 @@
     <value>28か国語への自動的、AI駆動型の翻訳。</value>
   </data>
   <data name="Automatically clear EXIF metadata from uploaded images to prevent accidental leakage of GPS and device information." xml:space="preserve">
-    <value>アップロードされた画像からEXIFメタデータを自動でクリアし、GPS情報やデバイス情報の誤っての漏洩を防ぎます。</value>
+    <value>アップロードされた画像からEXIFメタデータを自動でクリアし、GPS情報やデバイス情報の意図しない漏洩を防ぎます。</value>
   </data>
   <data name="Background Job Processing" xml:space="preserve">
     <value>バックグラウンドジョブ処理</value>
@@ -139,7 +139,7 @@
     <value>ダッシュボードへ</value>
   </data>
   <data name="Explore" xml:space="preserve">
-    <value>探検</value>
+    <value>探索</value>
   </data>
   <data name="FAQ" xml:space="preserve">
     <value>よくある質問</value>

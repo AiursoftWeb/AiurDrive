@@ -73,7 +73,7 @@
     <value>Traduction automatique, alimentée par l&apos;IA, en 28 langues.</value>
   </data>
   <data name="Automatically clear EXIF metadata from uploaded images to prevent accidental leakage of GPS and device information." xml:space="preserve">
-    <value>Effacer automatiquement les métadonnées EXIF des images téléchargées pour éviter toute fuite accidentelle d&apos;informations GPS et de l&apos;appareil.</value>
+    <value>Effacer automatiquement les métadonnées EXIF des images téléversées pour éviter toute fuite accidentelle d&apos;informations GPS et de l&apos;appareil.</value>
   </data>
   <data name="Background Job Processing" xml:space="preserve">
     <value>Traitement des tâches en arrière-plan</value>
@@ -271,7 +271,7 @@
     <value>Sécurisez vos documents sensibles dans une zone isolée accessible uniquement via des jetons signés cryptographiquement et limités dans le temps.</value>
   </data>
   <data name="Self Host" xml:space="preserve">
-    <value>Hébergement auto</value>
+    <value>Auto-hébergement</value>
   </data>
   <data name="Self-Hosted" xml:space="preserve">
     <value>Hébergé par vous-même</value>

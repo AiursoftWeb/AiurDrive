@@ -19,13 +19,13 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Create New Site" xml:space="preserve">
-    <value>Neuen Ort erstellen</value>
+    <value>Neue Site erstellen</value>
   </data>
   <data name="Create Site" xml:space="preserve">
     <value>Seite erstellen</value>
   </data>
   <data name="If enabled, anyone with the link can view files (read-only). All uploads require authentication." xml:space="preserve">
-    <value>Wenn aktiviert, kann jeder mit dem Link Dateien anzeigen (nur Lesen). Alle Hochläufe erfordern Authentifizierung.</value>
+    <value>Wenn aktiviert, kann jeder mit dem Link Dateien anzeigen (nur Lesen). Alle Uploads erfordern eine Authentifizierung.</value>
   </data>
   <data name="Only lowercase letters, numbers and hyphens are allowed." xml:space="preserve">
     <value>Es sind nur Kleinbuchstaben, Zahlen und Bindestriche erlaubt.</value>

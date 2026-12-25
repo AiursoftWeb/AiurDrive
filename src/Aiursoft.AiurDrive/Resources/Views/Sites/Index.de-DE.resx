@@ -43,10 +43,10 @@
     <value>Eigentümer</value>
   </data>
   <data name="Site Name" xml:space="preserve">
-    <value>Standortname</value>
+    <value>Site-Name</value>
   </data>
   <data name="Sites Management" xml:space="preserve">
-    <value>Standortverwaltung</value>
+    <value>Site-Verwaltung</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Status</value>

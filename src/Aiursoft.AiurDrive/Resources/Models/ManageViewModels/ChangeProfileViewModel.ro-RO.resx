@@ -25,7 +25,7 @@
     <value>Numele este obligatoriu.</value>
   </data>
   <data name="The {0} must be at least {1} characters long." xml:space="preserve">
-    <value>Numele trebuie să aibă cel puțin {1} caractere.</value>
+    <value>Câmpul {0} trebuie să aibă cel puțin {1} caractere.</value>
   </data>
   <data name="The {0} must be at max {1} characters long." xml:space="preserve">
     <value>Numele {0} trebuie să aibă cel mult {1} caractere.</value>

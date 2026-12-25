@@ -61,7 +61,7 @@
     <value>डॉकर कंटेनर</value>
   </data>
   <data name="Environment" xml:space="preserve">
-    <value>पर्यावरण</value>
+    <value>एनवायरनमेंट</value>
   </data>
   <data name="GC Memory" xml:space="preserve">
     <value>जीसी मेमोरी</value>
@@ -106,7 +106,7 @@
     <value>प्रक्रिया आर्किटेक्चर</value>
   </data>
   <data name="Property" xml:space="preserve">
-    <value>संपत्ति</value>
+    <value>गुण</value>
   </data>
   <data name="Protocol" xml:space="preserve">
     <value>प्रोटोकॉल</value>

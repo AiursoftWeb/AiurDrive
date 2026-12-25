@@ -28,7 +28,7 @@
     <value>Редактируемый</value>
   </data>
   <data name="No sites have been shared with you yet." xml:space="preserve">
-    <value>Сайты пока никем не были поделены с вами.</value>
+    <value>С вами пока не поделились ни одним сайтом.</value>
   </data>
   <data name="Open" xml:space="preserve">
     <value>Открыть</value>
@@ -58,7 +58,7 @@
     <value>Имя сайта</value>
   </data>
   <data name="Sites Shared with You" xml:space="preserve">
-    <value>Сайты, поделённые со мной</value>
+    <value>Сайты, которыми с вами поделились</value>
   </data>
   <data name="Unknown" xml:space="preserve">
     <value>Неизвестно</value>

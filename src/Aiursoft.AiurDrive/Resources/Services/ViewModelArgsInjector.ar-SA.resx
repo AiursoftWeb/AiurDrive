@@ -142,7 +142,7 @@
     <value>إدارة المشاركات</value>
   </data>
   <data name="My Drive" xml:space="preserve">
-    <value>مُسْتَخْرَجِيَّتِي</value>
+    <value>ملفاتي</value>
   </data>
   <data name="Not Found" xml:space="preserve">
     <value>غير موجود</value>
@@ -208,7 +208,6 @@
     <value>الخزنة</value>
   </data>
   <data name="Zero-Trust Vault" xml:space="preserve">
-    <value>خزنة الصفرية الثقة</value>
+    <value>خزنة الثقة الصفرية</value>
   </data>
-
 </root>

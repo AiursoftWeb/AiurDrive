@@ -91,7 +91,7 @@
     <value>إدارة أي موقع</value>
   </data>
   <data name="Manage Global Settings" xml:space="preserve">
-    <value>إدارة الإعدادات العالمية</value>
+    <value>إدارة الإعدادات العامة</value>
   </data>
   <data name="Override Site Storage Size" xml:space="preserve">
     <value>تجاوز حجم تخزين الموقع</value>

@@ -232,7 +232,7 @@
     <value>ओपनआईडी कनेक्ट एकीकरण</value>
   </data>
   <data name="Physically isolated storage modes (Workspace &amp; Vault), automatic image optimization, and robust path traversal protection." xml:space="preserve">
-    <value>शारीरिक रूप से अलगाव वाले स्टोरेज मोड (वर्कस्पेस और वॉल्ट), स्वचालित इमेज ऑप्टिमाइज़ेशन, और बलवान पाथ ट्रैवर्सल सुरक्षा।</value>
+    <value>भौतिक रूप से पृथक स्टोरेज मोड (वर्कस्पेस और वॉल्ट), स्वचालित इमेज ऑप्टिमाइज़ेशन, और बलवान पाथ ट्रैवर्सल सुरक्षा।</value>
   </data>
   <data name="Powerful" xml:space="preserve">
     <value>शक्तिशाली</value>
@@ -268,7 +268,7 @@
     <value>किसी भी OpenID Connect प्रदाता के साथ सहज एकीकरण, स्वचालित भूमिका सिंक्रनाइज़ेशन के साथ।</value>
   </data>
   <data name="Secure your sensitive documents in an isolated area accessible only via time-limited, cryptographically signed tokens." xml:space="preserve">
-    <value>सुरक्षित अपने संवेदनशील दस्तावेज़ एक सुरक्षित क्षेत्र में जहाँ केवल समय-सीमित, क्रिप्टोग्राफिक रूप से हस्ताक्षरित टोकन के माध्यम से पहुँच उपलब्ध है।</value>
+    <value>अपने संवेदनशील दस्तावेज़ों को एक पृथक क्षेत्र में सुरक्षित रखें, जहाँ केवल समय-सीमित, क्रिप्टोग्राफिक रूप से हस्ताक्षरित टोकन के माध्यम से ही पहुँच संभव है।</value>
   </data>
   <data name="Self Host" xml:space="preserve">
     <value>सेल्फ होस्ट</value>

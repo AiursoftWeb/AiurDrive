@@ -37,7 +37,7 @@
     <value>確認密碼</value>
   </data>
   <data name="Connecting to secure vault..." xml:space="preserve">
-    <value>正在連線至安全金鑰庫...</value>
+    <value>正在連線至安全保險庫...</value>
   </data>
   <data name="Create Secure Vault" xml:space="preserve">
     <value>建立安全金庫</value>
@@ -94,7 +94,7 @@
     <value>資料夾名稱不能包含斜線。</value>
   </data>
   <data name="Initialize Vault" xml:space="preserve">
-    <value>初始化金鑰庫</value>
+    <value>初始化保險庫</value>
   </data>
   <data name="Invalid name." xml:space="preserve">
     <value>名稱無效。</value>
@@ -106,7 +106,7 @@
     <value>最後機會：您所有的資料都將被清除。此操作無法復原。確認要格式化嗎？</value>
   </data>
   <data name="Lock Vault" xml:space="preserve">
-    <value>鎖定保險箱</value>
+    <value>鎖定保險庫</value>
   </data>
   <data name="Minimum 8 characters" xml:space="preserve">
     <value>至少 8 個字元</value>

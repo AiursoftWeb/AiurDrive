@@ -154,7 +154,7 @@
     <value>รีเซ็ตและล้างข้อมูล Vault</value>
   </data>
   <data name="Root" xml:space="preserve">
-    <value>ราก</value>
+    <value>รูท</value>
   </data>
   <data name="Set Vault Password" xml:space="preserve">
     <value>ตั้งรหัสผ่าน Vault</value>
@@ -175,7 +175,7 @@
     <value>ปลดล็อค</value>
   </data>
   <data name="Up Level" xml:space="preserve">
-    <value>ระดับ上一层</value>
+    <value>ระดับก่อนหน้า</value>
   </data>
   <data name="Updating" xml:space="preserve">
     <value>กำลังอัปเดต</value>
@@ -211,7 +211,7 @@
     <value>Zero-Trust</value>
   </data>
   <data name="Zero-Trust Architecture" xml:space="preserve">
-    <value>สถาปัตยกรรมศูนย์ความไว้วางใจ</value>
+    <value>สถาปัตยกรรมแบบ Zero-Trust</value>
   </data>
   <data name="already exists in this folder. Overwrite it?" xml:space="preserve">
     <value>มีอยู่แล้วในโฟลเดอร์นี้ จะเขียนทับหรือไม่?</value>

@@ -211,7 +211,6 @@
     <value>คลัง</value>
   </data>
   <data name="Zero-Trust Vault" xml:space="preserve">
-    <value>Zero-Trust Vault</value>
+    <value>คลังข้อมูลแบบ Zero-Trust</value>
   </data>
-
 </root>

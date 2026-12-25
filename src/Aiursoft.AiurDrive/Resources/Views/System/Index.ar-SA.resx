@@ -94,7 +94,7 @@
     <value>الطريقة</value>
   </data>
   <data name="Migration" xml:space="preserve">
-    <value>الهجرة</value>
+    <value>الترحيل</value>
   </data>
   <data name="Path" xml:space="preserve">
     <value>المسار</value>
@@ -118,7 +118,7 @@
     <value>IP البعيد</value>
   </data>
   <data name="Remote Port" xml:space="preserve">
-    <value>البورت البعيد</value>
+    <value>المنفذ البعيد</value>
   </data>
   <data name="Request HTTP Headers" xml:space="preserve">
     <value>رؤوس HTTP للطلب</value>

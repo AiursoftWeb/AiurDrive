@@ -28,7 +28,7 @@
     <value>หากเปิดใช้งาน ผู้ใดก็ตามที่มีลิงก์สามารถดูไฟล์ได้ (อ่านอย่างเดียว) การอัปโหลดทุกครั้งต้องยืนยันตัวตน</value>
   </data>
   <data name="Only lowercase letters, numbers and hyphens are allowed." xml:space="preserve">
-    <value>อนุญาตเฉพาะตัวอักษรพิมพ์เล็ก ตัวเลข และเครื่องหมายขีดล่างเท่านั้น</value>
+    <value>อนุญาตเฉพาะตัวอักษรพิมพ์เล็ก ตัวเลข และเครื่องหมายขีดกลาง (-) เท่านั้น</value>
   </data>
   <data name="Private - Only invited people can browse or manage the files. Used for team collaboration or personal storage." xml:space="preserve">
     <value>ส่วนตัว - เฉพาะผู้ที่ได้รับการเชิญเท่านั้นที่สามารถดูหรือจัดการไฟล์ได้ ใช้สำหรับการทำงานร่วมกันเป็นทีมหรือเก็บข้อมูลส่วนตัว</value>

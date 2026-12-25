@@ -43,7 +43,7 @@
     <value>Auftrag Name</value>
   </data>
   <data name="Last run" xml:space="preserve">
-    <value>Zuletzt ausgeführt:</value>
+    <value>Zuletzt ausgeführt</value>
   </data>
   <data name="Monitor and manage background job queues and their execution status." xml:space="preserve">
     <value>Überwachen und Verwalten von Hintergrundaufgaben-Queues und deren Ausführungsstatus.</value>
@@ -85,7 +85,7 @@
     <value>Warteschlange am</value>
   </data>
   <data name="Recent Execution History" xml:space="preserve">
-    <value>Aktuelle Ausführungsverlauf</value>
+    <value>Aktueller Ausführungsverlauf</value>
   </data>
   <data name="Registered Jobs" xml:space="preserve">
     <value>Registrierte Jobs</value>

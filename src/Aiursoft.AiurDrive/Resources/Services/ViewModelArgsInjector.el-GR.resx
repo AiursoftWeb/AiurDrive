@@ -40,7 +40,7 @@
     <value>Ανώνυμος</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
-    <value>Ημικυκλικές Εργασίες</value>
+    <value>Εργασίες Παρασκηνίου</value>
   </data>
   <data name="Bad Request" xml:space="preserve">
     <value>Λάθος Αίτημα</value>
@@ -210,5 +210,4 @@
   <data name="Zero-Trust Vault" xml:space="preserve">
     <value>Αποθήκη Μηδενικής Εμπιστοσύνης</value>
   </data>
-
 </root>

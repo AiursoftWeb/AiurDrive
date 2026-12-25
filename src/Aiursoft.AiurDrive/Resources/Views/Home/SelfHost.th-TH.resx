@@ -103,7 +103,7 @@
     <value>สคริปต์ต่อไปนี้จะติดตั้งหรืออัปเดตแอปนี้บนเซิร์ฟเวอร์ Ubuntu ของคุณ รองรับ Ubuntu 25.04</value>
   </data>
   <data name="Then run the following commands in a Linux shell:" xml:space="preserve">
-    <value>จากนั้นให้รันคำสั่งต่อไปนี้ในชells ของ Linux:</value>
+    <value>จากนั้นให้รันคำสั่งต่อไปนี้ในเชลล์ของ Linux:</value>
   </data>
   <data name="Value" xml:space="preserve">
     <value>ค่า</value>
@@ -118,4 +118,25 @@
     <value>และรหัสผ่านเริ่มต้นคือ:</value>
   </data>
 
+  <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
+    <value>&lt;strong&gt;ติดตั้ง&lt;/strong&gt;ได้ทุกที่</value>
+  </data>
+  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
+    <value>ชื่อผู้ใช้เริ่มต้นคือ &lt;code&gt;admin&lt;/code&gt; และรหัสผ่านเริ่มต้นคือ &lt;code&gt;admin123&lt;/code&gt;</value>
+  </data>
+  <data name="Image" xml:space="preserve">
+    <value>อิมเมจ</value>
+  </data>
+  <data name="Ports" xml:space="preserve">
+    <value>พอร์ต</value>
+  </data>
+  <data name="Binary path" xml:space="preserve">
+    <value>พาธไฟล์ไบนารี</value>
+  </data>
+  <data name="Data path" xml:space="preserve">
+    <value>พาธข้อมูล</value>
+  </data>
+  <data name="Config path" xml:space="preserve">
+    <value>พาธการตั้งค่า</value>
+  </data>
 </root>

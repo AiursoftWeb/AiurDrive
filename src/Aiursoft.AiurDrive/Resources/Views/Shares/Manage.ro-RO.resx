@@ -175,7 +175,7 @@
     <value>Rolul {0}</value>
   </data>
   <data name="Role {0} and {1} other role" xml:space="preserve">
-    <value>Rolul {0} și încă un rol</value>
+    <value>Rolul {0} și încă {1} rol</value>
   </data>
   <data name="Role {0} and {1} other roles" xml:space="preserve">
     <value>Rolul {0} și încă {1} roluri</value>
