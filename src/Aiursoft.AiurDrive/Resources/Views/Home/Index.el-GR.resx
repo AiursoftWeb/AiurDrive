@@ -31,7 +31,7 @@
     <value>Μια πλήρης λύση για την πιστοποίηση χρηστών και τη διαχείριση προφίλ.</value>
   </data>
   <data name="A free, flexible file sharing center designed for local deployment." xml:space="preserve">
-    <value>Ένας δωρεάν, ευέλικτος κέντρος μορφής αρχείων που σχεδιάστηκε για τοπική εγκατάσταση.</value>
+    <value>Ένα δωρεάν, ευέλικτο κέντρο κοινοποίησης αρχείων σχεδιασμένο για τοπική εγκατάσταση.</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
     <value>Μια πλήρως ανταποκρινόμενη διάταξη που φαίνεται εξαιρετική τόσο σε επιτραπέζιους υπολογιστές όσο και σε κινητές συσκευές.</value>
@@ -100,7 +100,7 @@
     <value>Ελέγξτε την κατανάλωση αποθήκευσης με παγκόσμια όρια χωρητικότητας ιστότοπου, με πραγματικό χρόνο παρακολούθηση χρήσης.</value>
   </data>
   <data name="Core Values" xml:space="preserve">
-    <value>Κύριε Αξίες</value>
+    <value>Βασικές Αξίες</value>
   </data>
   <data name="Dashboard Website" xml:space="preserve">
     <value>Ιστοσελίδα Πίνακα Ελέγχου</value>
@@ -112,7 +112,7 @@
     <value>Σελίδα Συζητήσεων</value>
   </data>
   <data name="Dockerized architecture means you can get up and running in seconds. Low maintenance, high reliability." xml:space="preserve">
-    <value>Η δοκιμασμένη αρχιτεκτονική σημαίνει ότι μπορείτε να είστε έτοιμοι σε δευτερόλεπτα. Χαμηλή συντήρηση, υψηλή εμπιστοσύνη.</value>
+    <value>Η αρχιτεκτονική με Docker σημαίνει ότι μπορείτε να ξεκινήσετε σε δευτερόλεπτα. Χαμηλή συντήρηση, υψηλή αξιοπιστία.</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>Σε Docker για Ανάπτυξη</value>
@@ -286,7 +286,7 @@
     <value>Έξυπνη λειτουργία σκούρου θέματος που προσαρμόζεται αυτόματα στις ρυθμίσεις συστήματος του χρήστη.</value>
   </data>
   <data name="Start Now" xml:space="preserve">
-    <value>Ξεκίστε Τώρα</value>
+    <value>Ξεκινήστε Τώρα</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
     <value>Ξεκινήστε ένα νέο έργο</value>

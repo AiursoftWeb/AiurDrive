@@ -40,7 +40,7 @@
     <value>Σύνδεση με το ασφαλές θησαυροφυλάκιο...</value>
   </data>
   <data name="Create Secure Vault" xml:space="preserve">
-    <value>Δημιουργία Ασφαλούς Καταστήματος</value>
+    <value>Δημιουργία Ασφαλούς Θησαυροφυλακίου</value>
   </data>
   <data name="Decrypting file list..." xml:space="preserve">
     <value>Αποκρυπτογράφηση λίστας αρχείων...</value>
@@ -94,7 +94,7 @@
     <value>Το όνομα φακέλου δεν μπορεί να περιέχει πλάγιες γραμμές.</value>
   </data>
   <data name="Initialize Vault" xml:space="preserve">
-    <value>Ενεργοποίηση Κουφωτού</value>
+    <value>Αρχικοποίηση Θησαυροφυλακίου</value>
   </data>
   <data name="Invalid name." xml:space="preserve">
     <value>Μη έγκυρο όνομα.</value>
@@ -151,7 +151,7 @@
     <value>Μετονομασία...</value>
   </data>
   <data name="Reset and Wipe Vault" xml:space="preserve">
-    <value>Επαναφορά και Διαγραφή Κασσολογίου</value>
+    <value>Επαναφορά και Εκκαθάριση Θησαυροφυλακίου</value>
   </data>
   <data name="Root" xml:space="preserve">
     <value>Ρίζα</value>
@@ -163,7 +163,7 @@
     <value>Μέγεθος</value>
   </data>
   <data name="Start Upload" xml:space="preserve">
-    <value>Έναρξη Μετάβασης</value>
+    <value>Έναρξη Μεταφόρτωσης</value>
   </data>
   <data name="Storage limit: {0} GiB" xml:space="preserve">
     <value>Όριο αποθήκευσης: {0} GiB</value>

@@ -358,7 +358,7 @@
     <value>Вам понадобятся .NET 10 SDK, npm и ваша любимая IDE, например Visual Studio или JetBrains Rider. Полное руководство по настройке вы найдёте в нашей документации.</value>
   </data>
   <data name="Your Private Cloud" xml:space="preserve">
-    <value>Ваш частный облако</value>
+    <value>Ваше частное облако</value>
   </data>
   <data name="faster" xml:space="preserve">
     <value>быстрее</value>

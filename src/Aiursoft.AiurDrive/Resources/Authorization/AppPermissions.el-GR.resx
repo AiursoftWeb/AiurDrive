@@ -37,7 +37,7 @@
     <value>Επιτρέπει την τροποποίηση λεπτομερειών χρήστη, όπως ηλεκτρονικό ταχυδρομείο και ρόλους, και μπορεί επίσης να επαναφέρει κωδικούς πρόσβασης χρηστών.</value>
   </data>
   <data name="Allows overriding the storage size limit for any site." xml:space="preserve">
-    <value>Επιτρέπει την επιβολή περιορισμού του μεγέθους αποθήκευσης για οποιοδήποτε ιστοσελίδα.</value>
+    <value>Επιτρέπει την παράκαμψη του ορίου μεγέθους αποθήκευσης για οποιονδήποτε ιστότοπο.</value>
   </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>Επιτρέπει την μόνιμη διαγραφή ρόλων.</value>

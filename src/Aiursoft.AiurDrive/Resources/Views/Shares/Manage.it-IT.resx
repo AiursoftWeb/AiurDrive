@@ -175,7 +175,7 @@
     <value>Ruolo {0}</value>
   </data>
   <data name="Role {0} and {1} other role" xml:space="preserve">
-    <value>Ruolo {0} e un altro ruolo</value>
+    <value>Ruolo {0} e {1} altro ruolo</value>
   </data>
   <data name="Role {0} and {1} other roles" xml:space="preserve">
     <value>Ruolo {0} e altri {1} ruoli</value>
@@ -244,7 +244,7 @@
     <value>Chi può usare il link?</value>
   </data>
   <data name="{0} and {1} other user" xml:space="preserve">
-    <value>{0} e un altro utente</value>
+    <value>{0} e {1} altro utente</value>
   </data>
   <data name="{0} and {1} other users" xml:space="preserve">
     <value>{0} e {1} altri utenti</value>

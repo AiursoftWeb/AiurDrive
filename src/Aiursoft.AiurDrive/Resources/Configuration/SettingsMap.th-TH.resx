@@ -40,7 +40,7 @@
     <value>เลขที่ ICP</value>
   </data>
   <data name="Max Site Storage In GB" xml:space="preserve">
-    <value>สูงสุด ขนาดเก็บข้อมูลของไซต์ ในหน่วย GB</value>
+    <value>ขนาดพื้นที่จัดเก็บสูงสุดของไซต์ (GB)</value>
   </data>
   <data name="Max Sites Per Person" xml:space="preserve">
     <value>จำนวนไซต์สูงสุดต่อคน</value>

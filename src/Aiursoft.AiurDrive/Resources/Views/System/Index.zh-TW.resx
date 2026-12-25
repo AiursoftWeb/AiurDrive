@@ -160,7 +160,7 @@
     <value>表格</value>
   </data>
   <data name="This will gracefully shut down the application. A process manager is expected to restart it." xml:space="preserve">
-    <value>這將會優雅地關閉應用程式。預期進程管理器會重新啟動它。</value>
+    <value>這將會優雅地關閉應用程式。預期處理程序管理員會重新啟動它。</value>
   </data>
   <data name="Thread Count" xml:space="preserve">
     <value>執行緒數</value>

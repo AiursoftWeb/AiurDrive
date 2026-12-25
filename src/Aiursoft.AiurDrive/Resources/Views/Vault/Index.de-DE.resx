@@ -49,7 +49,7 @@
     <value>Entschlüsselung fehlgeschlagen:</value>
   </data>
   <data name="Decryption happens entirely on your device using your password. We never see your password or your raw data. Without your password, your files are &lt;strong&gt;forever inaccessible&lt;/strong&gt;." xml:space="preserve">
-    <value>Die Entschlüsselung erfolgt vollständig auf Ihrem Gerät unter Verwendung Ihres Passworts. Wir sehen niemals Ihr Passwort oder Ihre Rohdaten. Ohne Ihr Passwort sind Ihre Dateien &lt;strong&gt;unwiederholbar unzugänglich&lt;/strong&gt;.</value>
+    <value>Die Entschlüsselung erfolgt vollständig auf Ihrem Gerät unter Verwendung Ihres Passworts. Wir sehen niemals Ihr Passwort oder Ihre Rohdaten. Ohne Ihr Passwort sind Ihre Dateien &lt;strong&gt;dauerhaft unzugänglich&lt;/strong&gt;.</value>
   </data>
   <data name="Delete this encrypted file?" xml:space="preserve">
     <value>Dieses verschlüsselte Datei löschen?</value>
@@ -106,7 +106,7 @@
     <value>LETZTE CHANCE: Alle Ihre Daten werden gelöscht. Diese Aktion kann nicht rückgängig gemacht werden. Formatierung bestätigen?</value>
   </data>
   <data name="Lock Vault" xml:space="preserve">
-    <value>Schatzkiste sperren</value>
+    <value>Tresor sperren</value>
   </data>
   <data name="Minimum 8 characters" xml:space="preserve">
     <value>Mindestens 8 Zeichen</value>
@@ -154,7 +154,7 @@
     <value>Tresor zurücksetzen und löschen</value>
   </data>
   <data name="Root" xml:space="preserve">
-    <value>Wurzel</value>
+    <value>Stammverzeichnis</value>
   </data>
   <data name="Set Vault Password" xml:space="preserve">
     <value>Sicheres Passwort festlegen</value>
@@ -205,7 +205,7 @@
     <value>Alle Daten löschen</value>
   </data>
   <data name="Your files are encrypted &lt;strong&gt;locally&lt;/strong&gt; in your browser before upload. We never see your password, and without it, recovery is &lt;strong&gt;mathematically impossible&lt;/strong&gt;. Raw data is &lt;strong&gt;never&lt;/strong&gt; uploaded to our server." xml:space="preserve">
-    <value>Ihre Dateien werden &lt;strong&gt;lokal&lt;/strong&gt; in Ihrem Browser vor dem Hochladen verschlüsselt. Wir sehen Ihr Passwort niemals, und ohne eine Wiederherstellung ist &lt;strong&gt;mathematisch unmöglich&lt;/strong&gt;. Rohdaten werden &lt;strong&gt;niemals&lt;/strong&gt; auf unseren Server hochgeladen.</value>
+    <value>Ihre Dateien werden &lt;strong&gt;lokal&lt;/strong&gt; in Ihrem Browser vor dem Hochladen verschlüsselt. Wir sehen Ihr Passwort niemals, und ohne es ist eine Wiederherstellung &lt;strong&gt;mathematisch unmöglich&lt;/strong&gt;. Rohdaten werden &lt;strong&gt;niemals&lt;/strong&gt; auf unseren Server hochgeladen.</value>
   </data>
   <data name="Zero-Trust" xml:space="preserve">
     <value>Zero-Trust</value>

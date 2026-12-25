@@ -67,7 +67,7 @@
     <value>Память GC</value>
   </data>
   <data name="GC Mode" xml:space="preserve">
-    <value>Режим ГС</value>
+    <value>Режим GC</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
     <value>Количество дескрипторов</value>

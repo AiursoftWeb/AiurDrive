@@ -64,7 +64,7 @@
     <value>اسم المشروع</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
-    <value>رقم ترخيص ICP للمستخدمين في البر الرئيسي لصين. اتركه فارغًا لإخفائه.</value>
+    <value>رقم ترخيص ICP للمستخدمين في البر الرئيسي للصين. اتركه فارغًا لإخفائه.</value>
   </data>
   <data name="The URL of the company or project. E.g. https://www.aiursoft.com" xml:space="preserve">
     <value>عنوان URL للشركة أو المشروع. مثال: https://www.aiursoft.com</value>

@@ -40,7 +40,7 @@
     <value>أدخل السرية</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
-    <value>الإعدادات العالمية</value>
+    <value>الإعدادات العامة</value>
   </data>
   <data name="Manage global application settings. Configuration overrides are read-only." xml:space="preserve">
     <value>إدارة إعدادات التطبيق العالمية. الإعدادات المُعدَّلة حسب التهيئة تكون فقط للقراءة.</value>

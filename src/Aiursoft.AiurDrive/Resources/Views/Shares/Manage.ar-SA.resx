@@ -175,7 +175,7 @@
     <value>الدور {0}</value>
   </data>
   <data name="Role {0} and {1} other role" xml:space="preserve">
-    <value>الدور {0} ودور آخر واحد</value>
+    <value>الدور {0} و{1} دور آخر</value>
   </data>
   <data name="Role {0} and {1} other roles" xml:space="preserve">
     <value>الدور {0} و{1} من الأدوار الأخرى</value>

@@ -34,7 +34,7 @@
     <value>Αρχιτεκτονική CPU</value>
   </data>
   <data name="CPU Cores" xml:space="preserve">
-    <value>Πύρηνοι CPU</value>
+    <value>Πυρήνες CPU</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Ακύρωση</value>
@@ -70,7 +70,7 @@
     <value>Λειτουργία GC</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>Αριθμός Αντιχειριδίων</value>
+    <value>Αριθμός λαβών (Handles)</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>Κεφαλίδα</value>
@@ -163,7 +163,7 @@
     <value>Αυτό θα τερματίσει την εφαρμογή με ασφάλεια. Αναμένεται ότι ένας διαχειριστής διεργασιών θα την επανεκκινήσει.</value>
   </data>
   <data name="Thread Count" xml:space="preserve">
-    <value>Αριθμός Διανυσμάτων</value>
+    <value>Αριθμός Νημάτων</value>
   </data>
   <data name="Uptime" xml:space="preserve">
     <value>Χρόνος λειτουργίας</value>

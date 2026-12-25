@@ -118,4 +118,25 @@
     <value>和預設密碼是：</value>
   </data>
 
+  <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
+    <value>&lt;strong&gt;隨處&lt;/strong&gt;部署</value>
+  </data>
+  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
+    <value>預設使用者名稱為 &lt;code&gt;admin&lt;/code&gt;，預設密碼為 &lt;code&gt;admin123&lt;/code&gt;。</value>
+  </data>
+  <data name="Image" xml:space="preserve">
+    <value>映像檔</value>
+  </data>
+  <data name="Ports" xml:space="preserve">
+    <value>連接埠</value>
+  </data>
+  <data name="Binary path" xml:space="preserve">
+    <value>執行檔路徑</value>
+  </data>
+  <data name="Data path" xml:space="preserve">
+    <value>數據路徑</value>
+  </data>
+  <data name="Config path" xml:space="preserve">
+    <value>設定路徑</value>
+  </data>
 </root>

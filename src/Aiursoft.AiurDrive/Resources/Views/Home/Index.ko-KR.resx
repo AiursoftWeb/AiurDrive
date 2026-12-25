@@ -31,7 +31,7 @@
     <value>사용자 인증 및 프로필 관리에 대한 완전한 솔루션입니다.</value>
   </data>
   <data name="A free, flexible file sharing center designed for local deployment." xml:space="preserve">
-    <value>로컬 배포를 위한 설계된 무료이고 유연한 파일 공유 센터</value>
+    <value>로컬 배포를 위해 설계된 무료이고 유연한 파일 공유 센터</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
     <value>데스크톱과 모바일 기기 모두에서 훌륭하게 보이는 완전 반응형 레이아웃.</value>
@@ -112,7 +112,7 @@
     <value>토론 페이지</value>
   </data>
   <data name="Dockerized architecture means you can get up and running in seconds. Low maintenance, high reliability." xml:space="preserve">
-    <value>도커화된 아키텍처는 초당 실행을 시작할 수 있음을 의미합니다. 유지보수 부담이 적고, 높은 신뢰성을 제공합니다.</value>
+    <value>도커화된 아키텍처 덕분에 몇 초 만에 설치하고 실행할 수 있습니다. 유지보수 부담이 적고, 높은 신뢰성을 제공합니다.</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>배포를 위한 Docker화</value>
@@ -232,7 +232,7 @@
     <value>OpenID Connect 연동</value>
   </data>
   <data name="Physically isolated storage modes (Workspace &amp; Vault), automatic image optimization, and robust path traversal protection." xml:space="preserve">
-    <value>물리적으로 분리된 스토리지 모드 (워크스페이스 &amp; 밸트), 자동 이미지 최적화, 강력한 경로 탐색 보호</value>
+    <value>물리적으로 분리된 스토리지 모드 (워크스페이스 및 볼트), 자동 이미지 최적화, 강력한 경로 탐색 보호</value>
   </data>
   <data name="Powerful" xml:space="preserve">
     <value>강력한</value>

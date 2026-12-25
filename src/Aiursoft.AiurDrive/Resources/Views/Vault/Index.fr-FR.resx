@@ -163,7 +163,7 @@
     <value>Taille</value>
   </data>
   <data name="Start Upload" xml:space="preserve">
-    <value>Démarrer le téléchargement</value>
+    <value>Démarrer le téléversement</value>
   </data>
   <data name="Storage limit: {0} GiB" xml:space="preserve">
     <value>Limite de stockage : {0} Gio</value>
@@ -181,7 +181,7 @@
     <value>Mise à jour</value>
   </data>
   <data name="Upload Secure File" xml:space="preserve">
-    <value>Télécharger un fichier sécurisé</value>
+    <value>Téléverser un fichier sécurisé</value>
   </data>
   <data name="Upload failed." xml:space="preserve">
     <value>Échec du téléchargement.</value>
@@ -205,7 +205,7 @@
     <value>Effacer toutes les données</value>
   </data>
   <data name="Your files are encrypted &lt;strong&gt;locally&lt;/strong&gt; in your browser before upload. We never see your password, and without it, recovery is &lt;strong&gt;mathematically impossible&lt;/strong&gt;. Raw data is &lt;strong&gt;never&lt;/strong&gt; uploaded to our server." xml:space="preserve">
-    <value>Vos fichiers sont chiffrés &lt;strong&gt;localement&lt;/strong&gt; dans votre navigateur avant le téléchargement. Nous ne voyons jamais votre mot de passe, et sans lui, la récupération est &lt;strong&gt;mathématiquement impossible&lt;/strong&gt;. Les données brutes ne sont &lt;strong&gt;jamais&lt;/strong&gt; téléchargées sur notre serveur.</value>
+    <value>Vos fichiers sont chiffrés &lt;strong&gt;localement&lt;/strong&gt; dans votre navigateur avant le téléversement. Nous ne voyons jamais votre mot de passe, et sans lui, la récupération est &lt;strong&gt;mathématiquement impossible&lt;/strong&gt;. Les données brutes ne sont &lt;strong&gt;jamais&lt;/strong&gt; téléchargées sur notre serveur.</value>
   </data>
   <data name="Zero-Trust" xml:space="preserve">
     <value>Zéro confiance</value>

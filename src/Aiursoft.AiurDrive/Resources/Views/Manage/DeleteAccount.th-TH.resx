@@ -61,7 +61,7 @@
     <value>การดำเนินการนี้จะลบโปรไฟล์และข้อมูลที่เกี่ยวข้องทั้งหมดของคุณออกจากเซิร์ฟเวอร์ของเราอย่างถาวร การดำเนินการนี้ไม่สามารถย้อนกลับได้</value>
   </data>
   <data name="To prevent breaking downstream dependencies or losing team assets, you must manually delete them or transfer their ownership to another user before you can delete your account." xml:space="preserve">
-    <value>เพื่อป้องกันไม่ให้การอ้างอิงที่ตามมาล้มเหลวหรือสูญเสียทรัพย์สินของทีม คุณต้องลบ它们ด้วยตนเองหรือโอนสิทธิ์ความเป็นเจ้าของให้ผู้ใช้รายอื่นก่อนที่คุณจะสามารถลบบัญชีของคุณได้</value>
+    <value>เพื่อป้องกันไม่ให้การอ้างอิงที่ตามมาล้มเหลวหรือสูญเสียทรัพย์สินของทีม คุณต้องลบออกด้วยตนเองหรือโอนสิทธิ์ความเป็นเจ้าของให้ผู้ใช้รายอื่นก่อนที่คุณจะสามารถลบบัญชีของคุณได้</value>
   </data>
   <data name="Yes, delete all my data" xml:space="preserve">
     <value>ใช่, ลบข้อมูลทั้งหมดของฉัน</value>

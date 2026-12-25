@@ -37,10 +37,10 @@
     <value>पासवर्ड की पुष्टि करें</value>
   </data>
   <data name="Connecting to secure vault..." xml:space="preserve">
-    <value>सुरक्षित कूप से जुड़ रहा है...</value>
+    <value>सुरक्षित वॉल्ट से जुड़ रहा है...</value>
   </data>
   <data name="Create Secure Vault" xml:space="preserve">
-    <value>सुरक्षित खजाना बनाएं</value>
+    <value>सुरक्षित वॉल्ट बनाएं</value>
   </data>
   <data name="Decrypting file list..." xml:space="preserve">
     <value>फ़ाइल सूची का डिक्रिप्शन हो रहा है...</value>
@@ -94,7 +94,7 @@
     <value>फोल्डर का नाम स्लैश नहीं रख सकता।</value>
   </data>
   <data name="Initialize Vault" xml:space="preserve">
-    <value>कूप प्रारंभ करें</value>
+    <value>वॉल्ट प्रारंभ करें</value>
   </data>
   <data name="Invalid name." xml:space="preserve">
     <value>अमान्य नाम।</value>
@@ -172,7 +172,7 @@
     <value>सिंक्रोनाइज़ कर रहा है...</value>
   </data>
   <data name="Unlock" xml:space="preserve">
-    <value>खोलें</value>
+    <value>अनलॉक करें</value>
   </data>
   <data name="Up Level" xml:space="preserve">
     <value>ऊपरी स्तर</value>
@@ -187,13 +187,13 @@
     <value>अपलोड विफल रहा।</value>
   </data>
   <data name="Vault Locked" xml:space="preserve">
-    <value>खजाना ताले में</value>
+    <value>वॉल्ट लॉक है</value>
   </data>
   <data name="Vault Password" xml:space="preserve">
     <value>खजाने की पासवर्ड</value>
   </data>
   <data name="Vault Settings" xml:space="preserve">
-    <value>कूप सेटिंग्स</value>
+    <value>वॉल्ट सेटिंग्स</value>
   </data>
   <data name="Vault has been formatted and reset to factory state." xml:space="preserve">
     <value>वॉल्ट को प्रारूपित कर दिया गया है और इसे कारखाने की स्थिति में रीसेट कर दिया गया है।</value>

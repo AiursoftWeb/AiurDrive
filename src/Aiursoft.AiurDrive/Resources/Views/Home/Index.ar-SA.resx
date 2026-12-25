@@ -97,7 +97,7 @@
     <value>التحقق من الاتساق</value>
   </data>
   <data name="Control storage consumption with global site capacity limits, featuring real-time usage monitoring." xml:space="preserve">
-    <value>تحكم في استهلاك التخزين باستخدام حدود سعة الموقع العالمية، مع مراقبة استخدام الوقت الفعلي.</value>
+    <value>تحكم في استهلاك التخزين باستخدام حدود سعة الموقع العالمية، مع مراقبة الاستخدام في الوقت الفعلي.</value>
   </data>
   <data name="Core Values" xml:space="preserve">
     <value>القيم الأساسية</value>
@@ -166,7 +166,7 @@
     <value>الأسئلة الشائعة</value>
   </data>
   <data name="Fully open-source and MIT licensed. No vendor lock-in, no hidden costs. Your server, your rules." xml:space="preserve">
-    <value>مصدر مفتوح بالكامل ومرخص بموجب ترخيص MIT. لا توجد قيود مورّد، ولا تكاليف خفية. خادمك، قواعده الخاصة.</value>
+    <value>مصدر مفتوح بالكامل ومرخص بموجب ترخيص MIT. لا توجد قيود مورّد، ولا تكاليف خفية. خادمك، قواعدك.</value>
   </data>
   <data name="Go to dashboard" xml:space="preserve">
     <value>انتقل إلى لوحة التحكم</value>
@@ -232,7 +232,7 @@
     <value>دمج OpenID Connect</value>
   </data>
   <data name="Physically isolated storage modes (Workspace &amp; Vault), automatic image optimization, and robust path traversal protection." xml:space="preserve">
-    <value>أنماط تخزين معزولة فعليًا (الموقع والخزان)، وتحسين الصور تلقائيًا، وحماية قوية من تجاوز المسارات.</value>
+    <value>أنماط تخزين معزولة فعليًا (مساحة العمل والخزنة)، وتحسين الصور تلقائيًا، وحماية قوية من تجاوز المسارات.</value>
   </data>
   <data name="Powerful" xml:space="preserve">
     <value>قوي</value>
@@ -274,7 +274,7 @@
     <value>استضافة ذاتية</value>
   </data>
   <data name="Self-Hosted" xml:space="preserve">
-    <value>مُضَعَّفٌ ذاتيًا</value>
+    <value>مستضاف ذاتيًا</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>تجاوزات الإعداد الذكية</value>

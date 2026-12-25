@@ -271,10 +271,10 @@
     <value>將您的敏感文件儲存在僅能透過時間有限、經密碼學簽署的權杖存取的隔離區域中。</value>
   </data>
   <data name="Self Host" xml:space="preserve">
-    <value>自行主機</value>
+    <value>自行架設</value>
   </data>
   <data name="Self-Hosted" xml:space="preserve">
-    <value>自行主機</value>
+    <value>自行架設</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>智慧型設定覆蓋</value>

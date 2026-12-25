@@ -19,10 +19,10 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Allow Image Preview" xml:space="preserve">
-    <value>Επιτροπή Προεπισκόπησης Εικόνας</value>
+    <value>Επιτρέπεται η προεπισκόπηση εικόνας</value>
   </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>Επιτρέψτε στον Χρήστη Να Τροποποιήσει το Κωδικό Όνομα</value>
+    <value>Επιτρέψτε στον Χρήστη Να Τροποποιήσει το Ψευδώνυμο</value>
   </data>
   <data name="Allow image preview in the file manager. This is only a front-end switch. Image processing is always enabled." xml:space="preserve">
     <value>Επιτρέπει την προεπισκόπηση εικόνας στο διαχειριστή αρχείων. Αυτό είναι μόνο ένας διακόπτης στην πρόσθετη διεπαφή. Η επεξεργασία εικόνας είναι πάντα ενεργοποιημένη.</value>
@@ -73,10 +73,10 @@
     <value>Το όνομα του σήματος της εταιρείας ή του έργου. Π.χ. Aiursoft.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
-    <value>Το λογότυπο του έργου που εμφανίζεται στην ναβιγατόρια και τον πόδα της σελίδας. Υποστήριξη jpg, png, svg.</value>
+    <value>Το λογότυπο του έργου που εμφανίζεται στη γραμμή πλοήγησης και στο υποσέλιδο. Υποστήριξη jpg, png, svg.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
-    <value>Το όνομα του έργου που εμφανίζεται στο πρόσωπο του χρήστη.</value>
+    <value>Το όνομα του έργου που εμφανίζεται στη διεπαφή χρήστη (frontend).</value>
   </data>
 
 </root>

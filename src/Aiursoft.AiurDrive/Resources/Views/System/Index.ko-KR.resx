@@ -139,7 +139,7 @@
     <value>행 수</value>
   </data>
   <data name="Scheme" xml:space="preserve">
-    <value>스키마</value>
+    <value>스킴</value>
   </data>
   <data name="Server &amp; Process Information" xml:space="preserve">
     <value>서버 및 프로세스 정보</value>
@@ -166,7 +166,7 @@
     <value>스레드 수</value>
   </data>
   <data name="Uptime" xml:space="preserve">
-    <value>稼働 시간</value>
+    <value>가동 시간</value>
   </data>
   <data name="User Name" xml:space="preserve">
     <value>사용자 이름</value>

@@ -91,7 +91,7 @@
     <value>Exécuter dans Visual Studio</value>
   </data>
   <data name="Self Host" xml:space="preserve">
-    <value>Hébergement auto</value>
+    <value>Auto-hébergement</value>
   </data>
   <data name="That will start a web server at http://localhost:5000 and you can test the app." xml:space="preserve">
     <value>Cela lancera un serveur web à l&apos;adresse http://localhost:5000 et vous pourrez tester l&apos;application.</value>
@@ -100,7 +100,7 @@
     <value>Le nom d&apos;utilisateur par défaut est :</value>
   </data>
   <data name="The following script will install/update this app on your Ubuntu server. Supports Ubuntu 25.04." xml:space="preserve">
-    <value>Le script suivant installera/mettre à jour cette application sur votre serveur Ubuntu. Prise en charge d&apos;Ubuntu 25.04.</value>
+    <value>Le script suivant installera ou mettra à jour cette application sur votre serveur Ubuntu. Prise en charge d&apos;Ubuntu 25.04.</value>
   </data>
   <data name="Then run the following commands in a Linux shell:" xml:space="preserve">
     <value>Ensuite, exécutez les commandes suivantes dans un shell Linux :</value>
@@ -118,4 +118,25 @@
     <value>et le mot de passe par défaut est :</value>
   </data>
 
+  <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
+    <value>&lt;strong&gt;Déployer&lt;/strong&gt; partout</value>
+  </data>
+  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
+    <value>Le nom d'utilisateur par défaut est &lt;code&gt;admin&lt;/code&gt; et le mot de passe par défaut est &lt;code&gt;admin123&lt;/code&gt;.</value>
+  </data>
+  <data name="Image" xml:space="preserve">
+    <value>Image</value>
+  </data>
+  <data name="Ports" xml:space="preserve">
+    <value>Ports</value>
+  </data>
+  <data name="Binary path" xml:space="preserve">
+    <value>Chemin binaire</value>
+  </data>
+  <data name="Data path" xml:space="preserve">
+    <value>Chemin des données</value>
+  </data>
+  <data name="Config path" xml:space="preserve">
+    <value>Chemin de configuration</value>
+  </data>
 </root>

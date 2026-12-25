@@ -157,7 +157,7 @@
     <value>ルート</value>
   </data>
   <data name="Set Vault Password" xml:space="preserve">
-    <value>vault パスワードを設定</value>
+    <value>保管庫のパスワードを設定</value>
   </data>
   <data name="Size" xml:space="preserve">
     <value>サイズ</value>

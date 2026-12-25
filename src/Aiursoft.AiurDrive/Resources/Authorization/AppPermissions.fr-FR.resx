@@ -37,7 +37,7 @@
     <value>Permet de modifier les détails de l&apos;utilisateur tels que l&apos;e-mail et les rôles, et peut également réinitialiser les mots de passe des utilisateurs.</value>
   </data>
   <data name="Allows overriding the storage size limit for any site." xml:space="preserve">
-    <value>Permet de contourner la limite de taille de stockage pour n&apos;importe quel site.</value>
+    <value>Permet de remplacer la limite de taille de stockage pour n&apos;importe quel site.</value>
   </data>
   <data name="Allows the permanent deletion of roles." xml:space="preserve">
     <value>Permet la suppression définitive des rôles.</value>

@@ -112,7 +112,7 @@
     <value>फ़ाइल प्रबंधक</value>
   </data>
   <data name="Global Settings" xml:space="preserve">
-    <value>सार्वभौम सेटिंग्स</value>
+    <value>ग्लोबल सेटिंग्स</value>
   </data>
   <data name="Home" xml:space="preserve">
     <value>होम</value>
@@ -124,7 +124,7 @@
     <value>जानकारी</value>
   </data>
   <data name="Internal Server Error" xml:space="preserve">
-    <value>आ interनल सर्वर त्रुटि</value>
+    <value>आंतरिक सर्वर त्रुटि</value>
   </data>
   <data name="Lockout" xml:space="preserve">
     <value>लॉकआउट</value>
@@ -205,10 +205,9 @@
     <value>उपयोगकर्ता</value>
   </data>
   <data name="Vault" xml:space="preserve">
-    <value>खजाना</value>
+    <value>वॉल्ट</value>
   </data>
   <data name="Zero-Trust Vault" xml:space="preserve">
     <value>ज़ीरो-ट्रस्ट वॉल्ट</value>
   </data>
-
 </root>
