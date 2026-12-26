@@ -166,7 +166,7 @@
     <value>Perguntas frequentes</value>
   </data>
   <data name="Fully open-source and MIT licensed. No vendor lock-in, no hidden costs. Your server, your rules." xml:space="preserve">
-    <value>Totalmente de código aberto e licenciado sob MIT. Sem trancamento de fornecedor, sem custos ocultos. Seu servidor, suas regras.</value>
+    <value>Totalmente open-source e licenciado sob MIT. Sem dependência de fornecedor, sem custos ocultos. Seu servidor, suas regras.</value>
   </data>
   <data name="Go to dashboard" xml:space="preserve">
     <value>Ir para o painel</value>
@@ -250,7 +250,7 @@
     <value>Ler o documento</value>
   </data>
   <data name="Ready to own your cloud?" xml:space="preserve">
-    <value>Pronto para ter o seu próprio nuvem?</value>
+    <value>Pronto para ter a sua própria nuvem?</value>
   </data>
   <data name="Responsive Design" xml:space="preserve">
     <value>Design Responsivo</value>

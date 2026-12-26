@@ -25,7 +25,7 @@
     <value>AiurDrive est une application simple de partage de fichiers en réseau. Déployez-la sur votre serveur, ouvrez AiurDrive dans votre navigateur, et gérez vos fichiers entre vous et votre serveur instantanément.</value>
   </data>
   <data name="Always create a personal fork before submitting PRs." xml:space="preserve">
-    <value>Créez toujours une copie personnelle avant d&apos;envoyer des demandes de tirage.</value>
+    <value>Créez toujours un fork personnel avant de soumettre des Pull Requests.</value>
   </data>
   <data name="Anywhere" xml:space="preserve">
     <value>Partout</value>

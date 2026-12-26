@@ -160,7 +160,7 @@
     <value>ฟรี</value>
   </data>
   <data name="Freedom" xml:space="preserve">
-    <value>อิสระภาพ</value>
+    <value>อิสรภาพ</value>
   </data>
   <data name="Frequently asked questions" xml:space="preserve">
     <value>คำถามที่พบบ่อย</value>
@@ -232,7 +232,7 @@
     <value>การผสานรวม OpenID Connect</value>
   </data>
   <data name="Physically isolated storage modes (Workspace &amp; Vault), automatic image optimization, and robust path traversal protection." xml:space="preserve">
-    <value>โหมดจัดเก็บข้อมูลที่แยกทางกายภาพ (พื้นที่ทำงาน &amp; ห้องนิรภัย), การปรับแต่งภาพอัตโนมัติ, และการป้องกันการเดินทางผ่านเส้นทางที่แข็งแกร่ง</value>
+    <value>โหมดจัดเก็บข้อมูลที่แยกทางกายภาพ (Workspace &amp; Vault), การปรับแต่งภาพอัตโนมัติ และการป้องกันการโจมตีแบบ path traversal อย่างแข็งแกร่ง</value>
   </data>
   <data name="Powerful" xml:space="preserve">
     <value>ทรงพลัง</value>

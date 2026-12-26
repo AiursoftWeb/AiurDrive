@@ -202,7 +202,7 @@
     <value>คลังข้อมูลแบบ Zero Trust</value>
   </data>
   <data name="sites max" xml:space="preserve">
-    <value>สูงสุด {{sites}}</value>
+    <value>ไซต์สูงสุด</value>
   </data>
 
 </root>
