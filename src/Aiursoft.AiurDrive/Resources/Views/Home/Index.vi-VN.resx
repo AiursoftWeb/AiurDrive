@@ -241,7 +241,7 @@
     <value>Bảo mật theo mặc định</value>
   </data>
   <data name="Quota Management" xml:space="preserve">
-    <value>Quota Management</value>
+    <value>Quản lý hạn mức</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>Ủy quyền RBAC</value>
@@ -298,7 +298,7 @@
     <value>Hỗ trợ cả biến môi trường và cài đặt dựa trên cơ sở dữ liệu, với ưu tiên tự động cho biến môi trường để ghi đè một cách liền mạch.</value>
   </data>
   <data name="Take full control of your data with industry-grade security and modern management features." xml:space="preserve">
-    <value>Thuê trọn vẹn quyền kiểm soát dữ liệu của bạn với bảo mật cấp ngành và các tính năng quản lý hiện đại.</value>
+    <value>Nắm trọn quyền kiểm soát dữ liệu của bạn với bảo mật cấp ngành và các tính năng quản lý hiện đại.</value>
   </data>
   <data name="Technical Lead" xml:space="preserve">
     <value>Trưởng nhóm Kỹ thuật</value>

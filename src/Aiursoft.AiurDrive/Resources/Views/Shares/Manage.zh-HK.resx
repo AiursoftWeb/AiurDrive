@@ -241,7 +241,7 @@
     <value>可見度</value>
   </data>
   <data name="Who can use the link?" xml:space="preserve">
-    <value>邊個可以使用此連結？</value>
+    <value>誰可以使用此連結？</value>
   </data>
   <data name="{0} and {1} other user" xml:space="preserve">
     <value>{0}及另外{1}位使用者</value>
