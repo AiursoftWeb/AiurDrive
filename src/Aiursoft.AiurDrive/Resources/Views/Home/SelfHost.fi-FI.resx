@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="About AiurDrive" xml:space="preserve">
+      <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
+    <value>&lt;strong&gt;Sijoita&lt;/strong&gt; minne tahansa</value>
+  </data>
+  <data name="About AiurDrive" xml:space="preserve">
     <value>Tietoja AiurDrivesta</value>
   </data>
   <data name="AiurDrive is a simple network file sharing app. Deploy this on your server, open AiurDrive in your browser, and manage your files between you and your server instantly." xml:space="preserve">
@@ -30,11 +33,20 @@
   <data name="Anywhere" xml:space="preserve">
     <value>Mihin tahansa</value>
   </data>
+  <data name="Binary path" xml:space="preserve">
+    <value>Binääritie</value>
+  </data>
+  <data name="Config path" xml:space="preserve">
+    <value>Konfiguraatiopolku</value>
+  </data>
   <data name="Container Context" xml:space="preserve">
     <value>Säiliöympäristö</value>
   </data>
   <data name="Contribute" xml:space="preserve">
     <value>Osallistu</value>
+  </data>
+  <data name="Data path" xml:space="preserve">
+    <value>Tietojen polku</value>
   </data>
   <data name="Deploy" xml:space="preserve">
     <value>Julkaise</value>
@@ -51,6 +63,9 @@
   <data name="First, install Docker." xml:space="preserve">
     <value>Asenna ensin Docker.</value>
   </data>
+  <data name="Image" xml:space="preserve">
+    <value>Kuva</value>
+  </data>
   <data name="Live Demo" xml:space="preserve">
     <value>Live Demo</value>
   </data>
@@ -59,6 +74,9 @@
   </data>
   <data name="Or with a custom port:" xml:space="preserve">
     <value>Tai mukautetulla portilla:</value>
+  </data>
+  <data name="Ports" xml:space="preserve">
+    <value>Portit</value>
   </data>
   <data name="Prerequisites" xml:space="preserve">
     <value>Edellytykset</value>
@@ -98,6 +116,9 @@
   </data>
   <data name="The default username is:" xml:space="preserve">
     <value>Oletus käyttäjätunnus on:</value>
+  </data>
+  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
+    <value>Oletuskäyttäjätunnus on: &lt;code&gt;admin&lt;/code&gt; ja oletussalasanana on: &lt;code&gt;admin123&lt;/code&gt;.</value>
   </data>
   <data name="The following script will install/update this app on your Ubuntu server. Supports Ubuntu 25.04." xml:space="preserve">
     <value>Seuraava skripti asentaa/päivittää tämän sovelluksen Ubuntu-palvelimellesi. Tukemalla Ubuntu 25.04.</value>

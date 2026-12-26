@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="About AiurDrive" xml:space="preserve">
+      <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
+    <value>&lt;strong&gt;Implante&lt;/strong&gt; em Qualquer Lugar</value>
+  </data>
+  <data name="About AiurDrive" xml:space="preserve">
     <value>Sobre o AiurDrive</value>
   </data>
   <data name="AiurDrive is a simple network file sharing app. Deploy this on your server, open AiurDrive in your browser, and manage your files between you and your server instantly." xml:space="preserve">
@@ -30,11 +33,20 @@
   <data name="Anywhere" xml:space="preserve">
     <value>Em qualquer lugar</value>
   </data>
+  <data name="Binary path" xml:space="preserve">
+    <value>Caminho do binário</value>
+  </data>
+  <data name="Config path" xml:space="preserve">
+    <value>Caminho da configuração</value>
+  </data>
   <data name="Container Context" xml:space="preserve">
     <value>Contexto do Container</value>
   </data>
   <data name="Contribute" xml:space="preserve">
     <value>Contribuir</value>
+  </data>
+  <data name="Data path" xml:space="preserve">
+    <value>Caminho dos dados</value>
   </data>
   <data name="Deploy" xml:space="preserve">
     <value>Implantar</value>
@@ -51,6 +63,9 @@
   <data name="First, install Docker." xml:space="preserve">
     <value>Primeiro, instale o Docker.</value>
   </data>
+  <data name="Image" xml:space="preserve">
+    <value>Imagem</value>
+  </data>
   <data name="Live Demo" xml:space="preserve">
     <value>Demonstração ao Vivo</value>
   </data>
@@ -59,6 +74,9 @@
   </data>
   <data name="Or with a custom port:" xml:space="preserve">
     <value>Ou com uma porta personalizada:</value>
+  </data>
+  <data name="Ports" xml:space="preserve">
+    <value>Portas</value>
   </data>
   <data name="Prerequisites" xml:space="preserve">
     <value>Pré-requisitos</value>
@@ -98,6 +116,9 @@
   </data>
   <data name="The default username is:" xml:space="preserve">
     <value>O nome de usuário padrão é:</value>
+  </data>
+  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
+    <value>O nome de usuário padrão é: &lt;code&gt;admin&lt;/code&gt;, e a senha padrão é: &lt;code&gt;admin123&lt;/code&gt;.</value>
   </data>
   <data name="The following script will install/update this app on your Ubuntu server. Supports Ubuntu 25.04." xml:space="preserve">
     <value>O script a seguir instalará/atualizará este aplicativo no seu servidor Ubuntu. Suporta Ubuntu 25.04.</value>
